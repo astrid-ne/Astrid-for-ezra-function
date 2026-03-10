@@ -1,0 +1,19 @@
+{
+    "compilerOptions": {
+      "target": "ESNext",
+      "module": "CommonJS",
+      "ignoreDeprecations": "5.0",
+      "moduleResolution": "Node", 
+      "strict": true,
+      "esModuleInterop": true,
+      "allowSyntheticDefaultImports": true,
+      "resolveJsonModule": true,
+      "outDir": "dist",
+      "baseUrl": ".",
+      "paths": {
+        "@pages/*": ["pages/*"]
+      }
+    },
+    "include": ["../tests", "../pages", "fixtures", "playwright.config.ts"]
+  }
+  
